@@ -1,3 +1,4 @@
+
 .site-header {
   position: sticky;
   z-index: 1000;
@@ -194,11 +195,18 @@
 @media (max-width: 850px) {
   .navbar {
     min-height: 72px;
-    padding: 0 5%;
+    padding: 0 12px;
+    gap: 10px;
+    box-sizing: border-box;
   }
 
   .menu-toggle {
     display: flex;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    margin-left: auto;
+    box-sizing: border-box;
   }
 
   .nav-links {
