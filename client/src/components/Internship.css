@@ -1,0 +1,357 @@
+.internship {
+  position: relative;
+  overflow: hidden;
+  padding: 100px 24px;
+  color: #f4f7ff;
+  background:
+    radial-gradient(circle at 5% 15%, rgba(103, 80, 255, 0.13), transparent 30%),
+    radial-gradient(circle at 95% 85%, rgba(0, 211, 190, 0.08), transparent 28%),
+    #080b14;
+}
+
+.internship-inner {
+  width: min(100%, 1060px);
+  margin: 0 auto;
+}
+
+.internship-header {
+  max-width: 720px;
+  margin: 0 auto 64px;
+  text-align: center;
+}
+
+.internship-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 16px;
+  color: #80e7d7;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.19em;
+}
+
+.internship-eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #80e7d7;
+  box-shadow: 0 0 12px rgba(128, 231, 215, 0.7);
+}
+
+.internship-title {
+  margin: 0;
+  color: #f5f7ff;
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 850;
+  letter-spacing: -0.055em;
+  line-height: 1.12;
+}
+
+.internship-title span {
+  color: #80e7d7;
+}
+
+.internship-subtitle {
+  max-width: 590px;
+  margin: 18px auto 0;
+  color: #a5afc4;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.internship-timeline {
+  position: relative;
+  display: grid;
+  gap: 30px;
+}
+
+.internship-timeline::before {
+  position: absolute;
+  top: 35px;
+  bottom: 35px;
+  left: 29px;
+  width: 1px;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(128, 231, 215, 0.5) 10%,
+    rgba(128, 231, 215, 0.16) 90%,
+    transparent
+  );
+  content: "";
+}
+
+.internship-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.internship-marker {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 60px;
+  height: 60px;
+  place-items: center;
+  border: 1px solid rgba(128, 231, 215, 0.35);
+  border-radius: 19px;
+  color: #9af0e3;
+  background: #10252b;
+  box-shadow: 0 0 0 7px rgba(8, 11, 20, 0.9);
+  font-size: 0.82rem;
+  font-weight: 850;
+  letter-spacing: 0.06em;
+}
+
+.internship-card {
+  min-width: 0;
+  padding: 30px 32px;
+  border: 1px solid rgba(151, 166, 195, 0.14);
+  border-radius: 24px;
+  background: linear-gradient(
+    125deg,
+    rgba(22, 29, 46, 0.96),
+    rgba(13, 18, 31, 0.96)
+  );
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.16);
+  transition:
+    transform 220ms ease,
+    border-color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.internship-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(128, 231, 215, 0.4);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+.internship-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.internship-type {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #80e7d7;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.internship-card h3 {
+  margin: 0;
+  color: #f5f7ff;
+  font-size: clamp(1.2rem, 2.6vw, 1.6rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.35;
+}
+
+.internship-card h4 {
+  margin: 9px 0 0;
+  color: #c1ccdf;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.internship-location {
+  margin: 8px 0 0;
+  color: #8f9bb2;
+  font-size: 0.85rem;
+}
+
+.internship-duration {
+  flex-shrink: 0;
+  padding: 9px 13px;
+  border: 1px solid rgba(151, 166, 195, 0.16);
+  border-radius: 999px;
+  color: #c4cde0;
+  background: rgba(255, 255, 255, 0.025);
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.internship-divider {
+  height: 1px;
+  margin: 25px 0;
+  background: linear-gradient(
+    90deg,
+    rgba(128, 231, 215, 0.24),
+    rgba(151, 166, 195, 0.08)
+  );
+}
+
+.internship-points {
+  display: grid;
+  gap: 13px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.internship-points li {
+  position: relative;
+  padding-left: 24px;
+  color: #aeb9cd;
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+
+.internship-points li::before {
+  position: absolute;
+  top: 0.65em;
+  left: 2px;
+  width: 7px;
+  height: 7px;
+  border: 2px solid #80e7d7;
+  border-radius: 50%;
+  content: "";
+}
+
+.internship-tech {
+  margin-top: 28px;
+}
+
+.internship-tech-label {
+  display: block;
+  margin-bottom: 12px;
+  color: #77859e;
+  font-size: 0.68rem;
+  font-weight: 850;
+  letter-spacing: 0.16em;
+}
+
+.internship-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.internship-tech-list span {
+  padding: 7px 11px;
+  border: 1px solid rgba(151, 166, 195, 0.14);
+  border-radius: 9px;
+  color: #c5d0e2;
+  background: rgba(255, 255, 255, 0.035);
+  font-size: 0.77rem;
+  font-weight: 650;
+  transition:
+    border-color 180ms ease,
+    color 180ms ease,
+    background 180ms ease;
+}
+
+.internship-tech-list span:hover {
+  border-color: rgba(128, 231, 215, 0.35);
+  color: #a2f5e9;
+  background: rgba(48, 177, 157, 0.08);
+}
+
+@media (max-width: 760px) {
+  .internship {
+    padding: 78px 18px;
+  }
+
+  .internship-header {
+    margin-bottom: 44px;
+  }
+
+  .internship-item {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .internship-timeline::before {
+    left: 23px;
+  }
+
+  .internship-marker {
+    width: 48px;
+    height: 48px;
+    border-radius: 15px;
+    font-size: 0.75rem;
+  }
+
+  .internship-card {
+    padding: 24px;
+    border-radius: 20px;
+  }
+
+  .internship-card-top {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .internship-duration {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 480px) {
+  .internship {
+    padding: 65px 14px;
+  }
+
+  .internship-eyebrow {
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+  }
+
+  .internship-item {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .internship-timeline::before {
+    display: none;
+  }
+
+  .internship-marker {
+    width: 42px;
+    height: 42px;
+    border-radius: 13px;
+    box-shadow: none;
+  }
+
+  .internship-card {
+    padding: 21px 18px;
+    border-radius: 18px;
+  }
+
+  .internship-card h4 {
+    font-size: 0.92rem;
+  }
+
+  .internship-points li {
+    font-size: 0.87rem;
+  }
+
+  .internship-tech-list {
+    gap: 7px;
+  }
+
+  .internship-tech-list span {
+    font-size: 0.72rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .internship-card,
+  .internship-tech-list span {
+    transition: none;
+  }
+
+  .internship-card:hover {
+    transform: none;
+  }
+}
