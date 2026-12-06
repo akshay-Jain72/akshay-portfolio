@@ -1,7 +1,7 @@
 import React from "react";
 import "./About.css";
 
-import resume from "../assets/certificates/AkshayJainResume.pdf";
+import resume from "../assets/certificates/Akshay_Jain_Resume.pdf";
 
 function About() {
   return (
